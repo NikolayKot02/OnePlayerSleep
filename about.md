@@ -6,9 +6,9 @@
 
 ## 📌 Project Overview
 
-**OnePlayerSleep** is an ultra-lightweight, high-performance Minecraft server plugin designed for Spigot, Paper, Purpur, and Folia (1.16 – 1.21.x & 26.x). It enables a single player sleeping in a bed to advance the world time to day and optionally clear bad weather without requiring all online players to sleep simultaneously.
+**OnePlayerSleep** is an ultra-lightweight, high-performance Minecraft server plugin designed for Spigot, Paper, Purpur, and Folia (1.16 – 1.21.x & 26.x up to 26.4). It enables a single player sleeping in a bed to advance the world time to day and optionally clear bad weather without requiring all online players to sleep simultaneously.
 
-- **Current Version:** `4.1.0`
+- **Current Version:** `4.2.0`
 - **Supported Platforms:** Paper, Purpur, Folia, Spigot (API 1.16+)
 - **Target Java Version:** Java 17+ (Java 21 LTS recommended)
 - **Primary Package:** `com.ops`
@@ -76,7 +76,7 @@ The plugin dynamically detects whether it is running on a Folia-based multithrea
 | **Folia Concurrency** | Dedicated [`SchedulerAdapter.java`](file:///Users/luno/ops/src/main/java/com/ops/SchedulerAdapter.java) | Resolved prior `NoSuchMethodException` and async world modification errors by using correct `Consumer<ScheduledTask>` reflection signatures for `GlobalRegionScheduler` and `EntityScheduler`. |
 | **Daytime Thunderstorms** | `isNightOrStormInOverworld()` | Supports skipping thunderstorm weather during daytime (`w.isThundering()`). |
 | **Tab Completion** | Implemented in [OnePlayerSleep.java](file:///Users/luno/ops/src/main/java/com/ops/OnePlayerSleep.java) | Permission-aware tab auto-completion for all subcommands. |
-| **Version Compatibility** | 1.16 through 1.21.x & 26.x | Compatible with all current and upcoming Spigot/Paper/Folia releases. |
+| **Version Compatibility** | 1.16 through 1.21.x & 26.x (up to 26.4) | Compatible with all current and upcoming Spigot/Paper/Folia releases. |
 | **Formatting Engine** | Legacy `&` -> `§` translation | Modern Paper servers can optionally benefit from MiniMessage / Adventure components for HEX gradients. |
 
 ---
@@ -126,5 +126,5 @@ The plugin dynamically detects whether it is running on a Folia-based multithrea
 mvn clean package
 
 # Output artifact location:
-# builds/OnePlayerSleep-4.1.0.jar
+# builds/OnePlayerSleep-4.2.0.jar
 ```
