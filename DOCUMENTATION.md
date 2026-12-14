@@ -4,7 +4,7 @@
 
 **OnePlayerSleep** is a lightweight, optimized Minecraft plugin that allows a single player to skip the night by sleeping, instead of requiring all players to sleep. It uses runtime scheduler detection so it stays simple on Paper and safe on Folia.
 
-**Version:** 4.1.0  
+**Version:** 4.2.0  
 **Author:** heyWaffie / LunoX2  
 **License:** MIT
 
@@ -21,13 +21,13 @@
 - 📊 **Message Controls** - Toggle broadcasts, command messages, console logs
 - ✨ **Aesthetic UI** - Beautiful colored console messages on startup/shutdown
 - 🚀 **Optimized Performance** - Message and config caching for minimal overhead
-- 🌐 **Multi-Version & Folia Support** - Spigot/Paper 1.16–1.21.x, 26.x, and Folia (Threaded Regions)
+- 🌐 **Multi-Version & Folia Support** - Spigot/Paper 1.16–1.21.x, 26.x (up to 26.4), and Folia (Threaded Regions)
 
 ---
 
 ## 📦 Installation
 
-1. Download `OnePlayerSleep-4.1.0.jar`
+1. Download `OnePlayerSleep-4.2.0.jar`
 2. Place the JAR file in your server's `plugins/` folder
 3. Restart your server (or reload)
 4. Configuration file will be auto-generated at `plugins/OnePlayerSleep/config.yml`
@@ -170,7 +170,7 @@ Grant all permissions:
 - ✅ **1.19.x** - Fully supported
 - ✅ **1.20.x** - Fully supported
 - ✅ **1.21.x (Tricky Trials)** - Fully supported
-- ✅ **26.x (Wilderness Bound / Game Drops)** - Fully supported
+- ✅ **26.1 – 26.4 (Game Drops)** - Fully supported
 - ✅ **Future versions** - Retains forward compatibility via Spigot & Folia APIs
 
 ### Server Software
@@ -325,7 +325,7 @@ cd OnePlayerSleep
 mvn clean package
 ```
 
-JAR will be generated at `builds/OnePlayerSleep-4.1.0.jar`
+JAR will be generated at `builds/OnePlayerSleep-4.2.0.jar`
 
 ### Project Structure
 
@@ -341,7 +341,7 @@ OnePlayerSleep/
 │           ├── config.yml
 │           └── plugin.yml
 ├── builds/
-│   └── OnePlayerSleep-4.1.0.jar
+│   └── OnePlayerSleep-4.2.0.jar
 ├── pom.xml
 └── README.md
 ```
@@ -350,7 +350,10 @@ OnePlayerSleep/
 
 ## 📝 Changelog
 
-### Version 4.1.0 (Current)
+### Version 4.2.0 (Current)
+- Added support for Minecraft 26.4
+
+### Version 4.1.0
 - Fixed Folia multithreading incompatibilities using dedicated `SchedulerAdapter` (`GlobalRegionScheduler` + `EntityScheduler`)
 - Added support for Minecraft 1.16 through 1.21.x and 26.x
 - Added sleeping during daytime thunderstorms support
@@ -408,6 +411,6 @@ MIT License.
 
 ---
 
-**Last Updated:** October 2026  
+**Last Updated:** December 2026  
 **Documentation Version:** 2.0  
-**Plugin Version:** 4.1.0
+**Plugin Version:** 4.2.0

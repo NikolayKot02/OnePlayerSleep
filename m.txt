@@ -1,6 +1,6 @@
 # OnePlayerSleep
 
-> **v4.1.0 · October 2026 · MIT · LunoX2**
+> **v4.2.0 · December 2026 · MIT · LunoX2**
 
 A lightweight Minecraft plugin that lets **one player skip the night for the entire server**.
 
@@ -20,7 +20,7 @@ A lightweight Minecraft plugin that lets **one player skip the night for the ent
 
 ## Installation
 
-1. Download `OnePlayerSleep-4.1.0.jar`
+1. Download `OnePlayerSleep-4.2.0.jar`
 2. Put it in `plugins/`
 3. Restart the server
 4. Edit `plugins/OnePlayerSleep/config.yml` (optional)
@@ -39,7 +39,7 @@ A lightweight Minecraft plugin that lets **one player skip the night for the ent
 
 ## Compatibility
 
-**Minecraft:** 1.16 – 1.21+ & 26.x  
+**Minecraft:** 1.16 – 1.21+ & 26.x (up to 26.4)  
 **Servers:** Folia · Paper · Purpur · Spigot  
 **Java:** 17+ · 21 LTS recommended
 

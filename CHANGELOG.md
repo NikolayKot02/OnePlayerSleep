@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.2.0] - 2026-12-14
+
+### Added
+- **Minecraft 26.4 Support:** Plugin marked compatible with Minecraft 26.4 (Spigot, Paper, Purpur, Folia).
+
+### Changed
+- Version bumped to 4.2.0 across `pom.xml`, `plugin.yml` and documentation.
+
 ## [4.1.0] - 2026-10-07
 
 ### Added
